@@ -1,0 +1,229 @@
+*{
+  margin:0px;
+  padding:0px;
+}
+
+/* STYLE SECTIONING TAGS */
+
+body {
+ background-color: #b8ebff; 
+}
+
+/* STYLE TEXT */
+
+h1 {
+  color: navy;
+  font-family: 'Alata', sans-serif;
+  font-size: 50px;
+  text-align: center;
+  margin-top: 35px;
+  margin-bottom: 20px;
+}
+
+h3{
+ font-family: 'Alata', sans-serif;
+  font-size: 27px;
+  text-align: center;
+}
+
+h4{
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 15px;
+  font-family: 'Alata', sans-serif;
+  font-size: 20px;
+  text-align: center;
+  color:#0000b8;
+}
+
+p{
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding-left: 20px;
+  
+}
+
+/*for sources*/
+.attribution {
+  text-align: center;
+  font-size: 11px;
+  margin: 3px;
+}
+
+/* STYLE IMAGES */
+img {
+  margin: 10px;
+  width: 26em;
+  border-radius: 10%;
+}
+
+/*on get informed page*/
+.articleImg{
+  width: 300px;
+  margin-right: 15px;
+  margin-left: 15px;
+}
+
+/*in page headers*/
+.coverImg {
+  text-align: center;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+  width: 40em;
+}
+
+
+iframe{
+  margin: 15px;
+}
+
+.floatLeft{
+  float: left;
+  overflow: auto;
+}
+
+div{
+  margin: 20px;
+}
+
+/*for resources in get informed page*/
+th{
+  background-color: #8adcff;
+  border-radius: 5%;
+  border: solid;
+  margin:20px;
+}
+
+/*for FAQ page*/
+.faq {
+  text-align: center;
+  border-weight: 3px;
+  padding: 10px;
+}
+
+/* STYLE NAV BAR */
+ul {
+  list-style-type: none;
+  background-color:#2894af;
+  overflow: hidden;
+  padding: 1em;
+  text-align: left;
+}
+
+li {
+  display:inline;
+}
+
+li a {
+  text-decoration: none;
+  font-family: "Lato", sans-serif;
+  font-weight: 7px;
+  color: white;
+  padding: 10px;
+  font-size: 17px;
+}
+
+li a:hover {
+  background-color:#6cc1e5;
+  color: black;
+}
+
+/*style lists on take action page*/
+.list {
+  background-color: #b8ebff;
+  list-style-type: square;
+  display: block;
+  width: 220px;
+  margin: 0 auto;
+}
+
+.listItem a{
+  text-decoration: underline;
+  display: list-item;
+  background-color: #b8ebff; 
+  text-align: center;
+  color: #0000b8;
+  font-size: 18px;
+  padding: 0px;
+}
+
+.listItem a:hover{
+  padding: 0px;
+  background-color: #75d8ff;
+  color: #0000b8;
+}
+
+/* STYLE BUTTONS */
+/*learn more button*/
+#linkHome {
+  color: white;
+  text-decoration: none;
+}
+button {
+  text-align: center;
+  margin: auto;
+  padding: 7px;
+  border-radius: 10px;
+  background-color: #19647e;
+  color: white;
+  font-size: 16px;
+  border: none;
+}
+  
+/*fact generator*/
+#factGen{
+  clear: both;
+  text-align: center;
+  margin-left: 15%;
+  margin-right: 15%;
+}
+#myBtn {
+  clear: both;
+  text-align: center;
+  margin: auto;
+  border-style: solid;
+  border-weight: 2px;
+  border-radius: 10px;
+  border-color: white;
+  padding: 14px;
+  font-size: 23px;
+  color: white;
+  background-color: #19647e;
+}
+
+#factHome {
+  clear: both;
+  width: 70%;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+  font-size: 30px;
+  padding: 10px;
+  background-color: white;
+  color: #19647e;
+}
+
+/* ADD MORE! */
+/*page responsiveness--in progress*/
+.flexboxContainer{
+  display:flex;
+  flex-direction: row; /*images in row horizontal*/
+  flex-wrap: nowrap; /*images stay next to each other as screen size changes*/
+  
+}
+
+.flexItem{
+  flex-basis:100%;
+  text-align: justify;
+}
+
+@media screen and (max-width: 700px){
+  .flexboxContainer{
+    flex-wrap: wrap;
+  }
+}
+
